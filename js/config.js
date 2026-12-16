@@ -28,7 +28,7 @@ export const PROFILE = {
     { icon: "github", label: "GitHub", url: "https://github.com/x0cc7" },
     { icon: "gitlab", label: "GitLab", url: "https://gitlab.com/x0cc7" },
     { icon: "discord", label: "Discord", url: "https://discord.gg/z6EAqeK48p" },
-    { icon: "gmail", label: "Email", url: "mailto:zpt0.connect@outlook.com" },
+    { icon: "gmail", label: "Email", url: "mailto:x0cc7@proton.me" },
   ],
 
   nav: [
