@@ -1,5 +1,5 @@
-import { PROFILE } from "../config.js?v=4";
-import { iconSVG, isImageUrl } from "./icons.js?v=4";
+import { PROFILE } from "../config.js?v=5";
+import { iconSVG, isImageUrl } from "./icons.js?v=5";
 
 const FALLBACK_NAV = [
   { id: "start", label: "start" },

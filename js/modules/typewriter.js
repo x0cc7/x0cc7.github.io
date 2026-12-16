@@ -1,4 +1,4 @@
-import { PROFILE } from "../config.js?v=4";
+import { PROFILE } from "../config.js?v=5";
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 

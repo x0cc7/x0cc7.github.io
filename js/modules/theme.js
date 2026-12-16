@@ -1,4 +1,4 @@
-import { PROFILE } from "../config.js?v=4";
+import { PROFILE } from "../config.js?v=5";
 
 export function applyTheme() {
   const r = document.documentElement.style;

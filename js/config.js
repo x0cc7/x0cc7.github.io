@@ -17,7 +17,7 @@ export const PROFILE = {
     {
       title: "JAXK - Redlights [Idleglance]",
       url: "./assets/song.mp3",
-      cover: "./assets/cover.webp?v=4",
+      cover: "./assets/cover.webp?v=5",
     },
   ],
   shuffleAudio: false,
@@ -47,6 +47,26 @@ export const PROFILE = {
           title: "Git2Page",
           url: "https://github.com/x0cc7/Git2Page",
           desc: "create and publish a dynamic portfolio by just providing your GitHub username.",
+        },
+        {
+          title: "Clonecord",
+          url: "https://github.com/x0cc7/Clonecord",
+          desc: "clone Discord servers from the client, as a Vencord plugin.",
+        },
+        {
+          title: "Questcord",
+          url: "https://github.com/x0cc7/Questcord",
+          desc: "automates Discord Quests with real-time progress tracking.",
+        },
+        {
+          title: "Manycord",
+          url: "https://github.com/x0cc7/Manycord",
+          desc: "removes Discord's 5-account switcher limit - more accounts, same native switcher.",
+        },
+        {
+          title: "DC-Lyra",
+          url: "https://github.com/x0cc7/DC-Lyra",
+          desc: "a modular Discord music bot with Lavalink audio, playlists and filters.",
         },
       ],
     },
